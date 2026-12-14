@@ -4,7 +4,7 @@
 
 -🐱‍👤 I’m currently helping to configure and integrate Datacenter Solutions 
 
--🌱 I’m currently learning functional programming (React.js) 
+-🌱 I’m currently learning functional programming (React.js and express.js) 
 
 -💚 I'm mostly pushing data to other branches rather than master 
 
