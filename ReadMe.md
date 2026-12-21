@@ -1,4 +1,4 @@
-give me fool code bro
+
 ## Welcome 👋
 
 - 🔭 I’m currently working at Bi Line Ltd.
