@@ -9,7 +9,7 @@
 -💚 I'm mostly pushing data to other branches rather than master 
 
 
--🐱‍💻 I’m currently building my own CRUD App projects 
+-🐱‍💻 I’m currently building my own CRUD App projects based on MERN Stack 
 
 -🚀 I’m going to participate in the next Cicada 3301 (Hope So) 
 
